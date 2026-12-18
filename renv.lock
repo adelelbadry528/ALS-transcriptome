@@ -383,6 +383,42 @@
       "Author": "Hervé Pagès [aut, cre], Patrick Aboyoun [aut], Robert Gentleman [aut], Saikat DebRoy [aut], Vince Carey [ctb], Nicolas Delhomme [ctb], Felix Ernst [ctb], Wolfgang Huber [ctb] ('matchprobes' vignette), Beryl Kanali [ctb] (Converted 'MultipleAlignments' vignette from Sweave to RMarkdown), Haleema Khan [ctb] (Converted 'matchprobes' vignette from Sweave to RMarkdown), Aidan Lakshman [ctb], Kieran O'Neill [ctb], Valerie Obenchain [ctb], Marcel Ramos [ctb], Albert Vill [ctb], Jen Wokaty [ctb] (Converted 'matchprobes' vignette from Sweave to RMarkdown), Erik Wright [ctb]",
       "Maintainer": "Hervé Pagès <hpages.on.github@gmail.com>"
     },
+    "BisqueRNA": {
+      "Package": "BisqueRNA",
+      "Version": "1.0.5",
+      "Source": "Repository",
+      "Title": "Decomposition of Bulk Expression with Single-Cell Sequencing",
+      "Authors@R": "c( person(given = 'Brandon', family = 'Jew', email = 'brandon.jew@ucla.edu', role = c('aut', 'cre')), person(given = 'Marcus', family = 'Alvarez', role = 'aut') )",
+      "Description": "Provides tools to accurately estimate cell type abundances  from heterogeneous bulk expression. A reference-based method utilizes single-cell information to generate a signature matrix and transformation of bulk expression for accurate regression based estimates. A marker-based method utilizes known cell-specific marker genes to measure relative abundances across samples. For more details, see Jew and Alvarez et al (2019) <doi:10.1101/669911>.",
+      "Depends": [
+        "R (>= 3.5.0)"
+      ],
+      "License": "GPL-3",
+      "Encoding": "UTF-8",
+      "LazyData": "false",
+      "RoxygenNote": "7.0.2",
+      "biocViews": "",
+      "Imports": [
+        "Biobase",
+        "limSolve",
+        "methods",
+        "stats"
+      ],
+      "Suggests": [
+        "Seurat",
+        "plyr",
+        "knitr",
+        "rmarkdown",
+        "testthat"
+      ],
+      "URL": "https://www.biorxiv.org/content/10.1101/669911v1",
+      "BugReports": "https://github.com/cozygene/bisque/issues",
+      "VignetteBuilder": "knitr",
+      "NeedsCompilation": "no",
+      "Author": "Brandon Jew [aut, cre], Marcus Alvarez [aut]",
+      "Maintainer": "Brandon Jew <brandon.jew@ucla.edu>",
+      "Repository": "CRAN"
+    },
     "DBI": {
       "Package": "DBI",
       "Version": "1.3.0",
@@ -5053,6 +5089,34 @@
       "Maintainer": "Lionel Henry <lionel@posit.co>",
       "Repository": "CRAN"
     },
+    "limSolve": {
+      "Package": "limSolve",
+      "Version": "2.0.3",
+      "Source": "Repository",
+      "Title": "Solving Linear Inverse Models",
+      "Authors@R": "c(person(\"Karline\",\"Soetaert\", role = c(\"aut\",\"cre\"),  email = \"karline.soetaert@nioz.nl\"), person(\"Karel\",\"Van den Meersche\", role = \"aut\"), person(\"Dick\",\"van Oevelen\", role = \"aut\",  email = \"dick.vanoevelen@nioz.nl\"), person(\"Charles L.\",\"Lawson\", role = \"ctb\",  comment = \"file inverse.f\"), person(\"Richard J.\",\"Hanson\", role = \"ctb\",  comment = \"file inverse.f\"), person(\"Jack\",\"Dongarra\", role = \"ctb\",  comment = \"files solve.f, inverse.f\"), person(\"Cleve\",\"Moler\", role = \"ctb\",  comment = \"file solve.f\") )",
+      "Author": "Karline Soetaert [aut, cre], Karel Van den Meersche [aut], Dick van Oevelen [aut], Charles L. Lawson [ctb] (file inverse.f), Richard J. Hanson [ctb] (file inverse.f), Jack Dongarra [ctb] (files solve.f, inverse.f), Cleve Moler [ctb] (file solve.f)",
+      "Maintainer": "Karline Soetaert <karline.soetaert@nioz.nl>",
+      "Depends": [
+        "R (>= 2.10)"
+      ],
+      "Imports": [
+        "quadprog",
+        "lpSolve",
+        "MASS"
+      ],
+      "Description": "Functions that (1) find the minimum/maximum of a linear or quadratic function: min or max (f(x)), where f(x) = ||Ax-b||^2 or f(x) = sum(a_i*x_i) subject to equality constraints Ex=f and/or inequality constraints Gx>=h, (2) sample an underdetermined- or overdetermined system Ex=f subject to Gx>=h, and if applicable Ax~=b,       (3) solve a linear system Ax=B for the unknown x. It includes banded and tridiagonal linear systems.",
+      "License": "GPL",
+      "Copyright": "inst/COPYRIGHTS",
+      "LazyData": "yes",
+      "NeedsCompilation": "yes",
+      "Suggests": [
+        "knitr",
+        "rmarkdown"
+      ],
+      "VignetteBuilder": "knitr",
+      "Repository": "CRAN"
+    },
     "limma": {
       "Package": "limma",
       "Version": "3.68.5",
@@ -5124,6 +5188,22 @@
       "License": "GPL (>= 2)",
       "SystemRequirements": "USE_C17",
       "NeedsCompilation": "yes",
+      "Repository": "CRAN"
+    },
+    "lpSolve": {
+      "Package": "lpSolve",
+      "Version": "5.6.23",
+      "Source": "Repository",
+      "Title": "Interface to 'Lp_solve' v. 5.5 to Solve Linear/Integer Programs",
+      "Authors@R": "c( person(\"Gábor\", \"Csárdi\", , \"csardi.gabor@gmail.com\", role = \"cre\"), person(\"Michel\", \"Berkelaar\", role = \"aut\") )",
+      "Description": "Lp_solve is freely available (under LGPL 2) software for solving linear, integer and mixed integer programs. In this implementation we supply a \"wrapper\" function in C and some R functions that solve general linear/integer problems, assignment problems, and transportation problems. This version calls lp_solve version 5.5.",
+      "License": "LGPL-2",
+      "URL": "https://github.com/gaborcsardi/lpSolve",
+      "BugReports": "https://github.com/gaborcsardi/lpSolve/issues",
+      "Encoding": "UTF-8",
+      "NeedsCompilation": "yes",
+      "Author": "Gábor Csárdi [cre], Michel Berkelaar [aut]",
+      "Maintainer": "Gábor Csárdi <csardi.gabor@gmail.com>",
       "Repository": "CRAN"
     },
     "magrittr": {
@@ -5863,6 +5943,23 @@
       "NeedsCompilation": "yes",
       "Author": "Hadley Wickham [aut, cre] (ORCID: <https://orcid.org/0000-0003-4757-117X>), Lionel Henry [aut], Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)",
       "Maintainer": "Hadley Wickham <hadley@posit.co>",
+      "Repository": "CRAN"
+    },
+    "quadprog": {
+      "Package": "quadprog",
+      "Version": "1.5-8",
+      "Source": "Repository",
+      "Type": "Package",
+      "Title": "Functions to Solve Quadratic Programming Problems",
+      "Date": "2019-11-20",
+      "Author": "S original by Berwin A. Turlach <Berwin.Turlach@gmail.com>  R port by Andreas Weingessel <Andreas.Weingessel@ci.tuwien.ac.at> Fortran contributions from Cleve Moler (dposl/LINPACK and (a modified version of) dpodi/LINPACK)",
+      "Maintainer": "Berwin A. Turlach <Berwin.Turlach@gmail.com>",
+      "Description": "This package contains routines and documentation for solving quadratic programming problems.",
+      "Depends": [
+        "R (>= 3.1.0)"
+      ],
+      "License": "GPL (>= 2)",
+      "NeedsCompilation": "yes",
       "Repository": "CRAN"
     },
     "qvalue": {

@@ -1,0 +1,50 @@
+Reference nuclei used per cell type (all donors):
+
+      Astrocytes         Meninges        Microglia     MotorNeurons 
+            6682             1095             9863             1331 
+Oligodendrocytes              OPC     OtherNeurons         Vascular 
+           30907             2411             1822              620 
+Subsampled nuclei for Bisque: 10500 | genes: 22238 
+
+Marker genes per cell type:
+
+      Astrocytes         Meninges        Microglia     MotorNeurons 
+              50               50               50               50 
+Oligodendrocytes              OPC     OtherNeurons         Vascular 
+              50               50               50               50 
+
+=== Estimated proportions, ALS vs Control (Wilcoxon) ===
+        cell_type mean_Control mean_ALS       p    FDR
+     MotorNeurons        0.048    0.012 0.00404 0.0323
+     OtherNeurons        0.044    0.028 0.04850 0.0776
+       Astrocytes        0.103    0.138 0.01620 0.0648
+        Microglia        0.171    0.191 0.04850 0.0776
+ Oligodendrocytes        0.571    0.554 0.21400 0.2450
+              OPC        0.045    0.041 0.21400 0.2450
+         Vascular        0.012    0.009 0.36800 0.3680
+         Meninges        0.007    0.027 0.04850 0.0776
+
+Agreement with marker scores (script 14), Spearman across the 12 samples:
+        cell_type spearman_vs_BRETIGEA
+          Neurons                 0.97
+       Astrocytes                 0.91
+        Microglia                 0.91
+ Oligodendrocytes                 0.48
+             OPCs                -0.17
+
+Correlation with condition (ALS = 1): total neurons -0.84 | microglia 0.53 
+DEGs main model: 5706 | adjusted for neuron + microglia proportions: 2703 (up 1468 / down 1235 ) | shared: 2322 
+
+=== Key genes, main vs proportion-adjusted model ===
+   gene main_log2FC main_padj adj_log2FC adj_padj
+   CHAT       -2.42   1.4e-15      -1.91  2.3e-03
+  STMN2       -3.09   9.9e-14      -1.60  6.6e-05
+   NEFL       -3.13   3.1e-14      -1.65  5.2e-04
+   CCL2        3.59   1.0e-05       3.85  4.1e-02
+ CHI3L2        4.17   3.0e-08       5.75  6.0e-06
+ S100A9        4.51   3.9e-11       3.26  2.0e-02
+   SPP1        1.32   3.1e-04       0.53  4.0e-01
+  RIPK1        0.55   5.4e-04       0.47  2.5e-01
+  RIPK3        1.50   1.5e-05       1.83  4.3e-04
+  HOXC8        7.22   7.3e-11       6.35  8.2e-03
+ HOXC10        8.53   5.3e-10       6.27  2.3e-02
