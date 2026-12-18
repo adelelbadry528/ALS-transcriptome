@@ -1,0 +1,133 @@
+=== A. Junction reads (unique) ===
+      sample condition unique_mapped_M STMN2_exon1_exon2 STMN2_exon1_cryptic2a
+ SRR32032813       ALS            63.2                21                     0
+ SRR32032814       ALS            67.7                27                     5
+ SRR32032815       ALS            66.1                55                     0
+ SRR32032816       ALS            64.8                67                     2
+ SRR32032817       ALS            65.5               106                     4
+ SRR32032818       ALS            63.1               103                     0
+ SRR32032819       ALS            63.0                99                     0
+ SRR32032820       ALS            65.0               157                     0
+ SRR32032821   Control            68.1               670                     0
+ SRR32032822   Control            65.3               919                     0
+ SRR32032823   Control            64.3              1050                     0
+ SRR32032824   Control            63.6               622                     0
+ UNC13A_exon20_exon21 UNC13A_intron20_cryptic STMN2_cryptic_fraction
+                    7                       0                  0.000
+                   12                       0                  0.156
+                    6                       0                  0.000
+                    5                       0                  0.029
+                    7                       0                  0.036
+                   16                       0                  0.000
+                    5                       0                  0.000
+                    8                       0                  0.000
+                   31                       0                  0.000
+                   29                       0                  0.000
+                   65                       0                  0.000
+                   48                       0                  0.000
+
+STMN2 cryptic exon 2a junction detected (>= 1 read): ALS 3 of 8, Control 0 of 4; Fisher p = 0.491 
+
+=== B. Reads in the cryptic exon 2a window vs an intron-1 background window (279 bp each) ===
+      sample condition cryptic_2a_reads intron1_background_reads
+ SRR32032813       ALS                0                        2
+ SRR32032814       ALS               12                        1
+ SRR32032815       ALS                6                        6
+ SRR32032816       ALS                8                        3
+ SRR32032817       ALS               10                        1
+ SRR32032818       ALS                8                        0
+ SRR32032819       ALS                2                        4
+ SRR32032820       ALS                6                        4
+ SRR32032821   Control                9                        9
+ SRR32032822   Control                8                        8
+ SRR32032823   Control               17                        8
+ SRR32032824   Control               10                       20
+ cryptic_per_100M cryptic_over_background
+              0.0                    0.33
+             17.7                    6.50
+              9.1                    1.00
+             12.3                    2.25
+             15.3                    5.50
+             12.7                    9.00
+              3.2                    0.60
+              9.2                    1.40
+             13.2                    1.00
+             12.3                    1.00
+             26.4                    2.00
+             15.7                    0.52
+Wilcoxon ALS vs Control, cryptic/background ratio: p = 0.347 
+
+=== C. Cryptic-exon-like junctions ===
+Unannotated junctions in >= 3 of 8 ALS (>= 2 reads) and no control: 2355 | anchored at a known splice site: 1772 | and inside a protein-coding gene expressed in controls: 1331 
+Anchored ALS-only junctions with the real labels: 1772 | other 494 splits: median 1430 , range 1128 - 1813 | rank of the real split: 7 of 495
+Known TDP-43 cryptic-exon genes among the filtered junctions: PFKP, AGRN 
+Known TDP-43 cryptic-exon genes among all ALS-only junctions (before the filters): AGRN, PFKP 
+
+    chr     start       end            gene gene_ctl_median_reads n_ALS
+ <char>     <int>     <int>          <char>                 <num> <num>
+  chr15  64855038  64921920 ENSG00000249240                 666.0     8
+   chr9 125585728 125650291         MAPKAP1                1583.0     8
+   chr7 131285462 131375423           MKLN1                2766.5     8
+   chrX  22168390  22190443            PHEX                 175.0     7
+   chr4  84810345  84816036           WDFY3               14202.5     7
+  chr22  48593933  48646596           TAFA5                1023.5     7
+   chr3 167620579 167621466           WDR49                1229.0     7
+   chr3  44458365  44469268          ZNF445                 496.5     7
+  chr19  16971034  16976001          CPAMD8                1861.5     6
+   chr8  38728672  38825307           TACC1                3201.0     6
+   chr1 155173475 155178771 ENSG00000273088                1295.5     6
+   chr5 143051540 143054438        ARHGAP26                2769.5     6
+  chr14  99793544  99850123            EML1                1784.0     6
+  chr14 103123484 103123878         TNFAIP2                 588.0     6
+  chr10  20899451  20908243            NEBL                3066.5     6
+   chr6  33065348  33069018        HLA-DPA1                1608.5     6
+   chr1 183806486 183865995            RGL1                2371.0     6
+  chr11  45900453  45901093        MAPK8IP1                9433.0     6
+   chr1  11829300  11833514           CLCN6                3392.5     6
+  chr10 124623605 124676764 ENSG00000258539                 749.5     6
+   chr8 141168526 141173326          DENND3                 590.0     6
+  chr11  48044872  48110057           PTPRJ                1357.0     6
+   chr2  46950723  46956838           TTC7A                1175.0     6
+   chr1  14924751  14960683            KAZN                2552.0     6
+   chr9 110942169 111038651           LPAR1                2942.0     6
+   chr1 240165751 240177920            FMN2                2524.5     6
+  chr11   6511430   6528521            RRP8                 786.5     6
+   chr8 115620061 115637233           TRPS1                 659.5     6
+  chr15  33825677  33827198            RYR3                5356.5     6
+  chr12  22287294  22334349         ST8SIA1                 309.0     6
+    chr     start       end            gene gene_ctl_median_reads n_ALS
+ <char>     <int>     <int>          <char>                 <num> <num>
+ total_ALS_reads
+           <num>
+              44
+              42
+              33
+              31
+              30
+              24
+              20
+              19
+              36
+              31
+              30
+              30
+              26
+              26
+              25
+              25
+              24
+              24
+              23
+              23
+              23
+              22
+              22
+              21
+              21
+              20
+              19
+              19
+              18
+              16
+ total_ALS_reads
+           <num>

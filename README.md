@@ -50,6 +50,16 @@ The external cohort shows the same immune-up / neuronal-down pattern with smalle
 |---|---|
 | ![External validation](results/09_external_validation_GSE153960/log2FC_this_study_vs_GSE153960.png) | ![Cell types](results/10_reference_deconvolution/proportions_stacked.png) |
 
+### TDP-43 cryptic splicing (script 17)
+
+Loss of nuclear TDP-43 lets cryptic exons into some neuronal transcripts; the best known is the cryptic exon 2a of STMN2 (truncated STMN2).
+
+- **STMN2 cryptic exon 2a junction** (exon 1 → exon 2a): detected in 3 of 8 ALS samples (2-5 reads each) and in none of the 4 controls (Fisher p = 0.49). Read coverage of exon 2a relative to an intron-1 background window is raised in the same ALS samples (ratio 5.5-9 in three of them), but the group difference is not significant (p = 0.35). Coverage is low because STMN2 itself is about 10-fold lower in ALS (fewer motor neurons), and bulk tissue dilutes the neurons that carry the cryptic exon.
+- **UNC13A cryptic exon**: no reads; the gene has only 5-16 junction reads per ALS sample, too few to detect it.
+- **Genome-wide screen**: 1,772 unannotated junctions anchored at a known splice site occur in at least 3 of 8 ALS samples and no control; with the real labels this number ranks 7th of all 495 possible 8-vs-4 splits of the samples (permutation p ≈ 0.014), a modest excess over chance. After requiring the host gene to be expressed in controls, 1,331 remain, including junctions in AGRN and PFKP, two genes reported to carry TDP-43-dependent cryptic exons.
+
+Bulk RNA-seq at this depth is a weak tool for cryptic splicing; the results are consistent with TDP-43 loss of function in part of the ALS samples but do not demonstrate it.
+
 ## Repository layout
 
 ```
@@ -62,12 +72,12 @@ counts/                      final STAR gene count matrix + provenance
 kallisto/qc/                 kallisto quantification QC
 qc/multiqc_report.html       FastQC / MultiQC of all 24 FASTQ files
 scripts/pipeline/            FASTQ to counts: download, reference, FastQC, STAR, RSeQC, kallisto
-scripts/R/                   numbered analysis scripts 00-16
+scripts/R/                   numbered analysis scripts 00-17
 results/                     kallisto_tximport, 01_exploratory, 02_DESeq2, 02_DESeq2_sensitivity_covariates,
                              03_comparison, 04_enrichment, 05_figures, 06_checks,
                              07_robustness_lfcThreshold_SVA_RUV, 08_celltype_deconvolution,
-                             09_external_validation_GSE153960, 10_reference_deconvolution
-reports/                     mapping QC, software versions, conda package list, project report
+                             09_external_validation_GSE153960, 10_reference_deconvolution, 11_cryptic_splicing
+reports/                     mapping QC, software versions, conda package list, project_report.md (full report)
 ```
 
 ## Figures
@@ -83,12 +93,13 @@ reports/                     mapping QC, software versions, conda package list, 
 2. FASTQ to counts: run `scripts/pipeline/01_*.sh` to `08_*.sh` from the project root (see `scripts/pipeline/README.md`).
 3. Statistics: open `ALS-transcriptome.Rproj` (or set the working directory to the project root) and run `scripts/R/` in numerical order. Paths are relative to the project root (`here` package).
 
-Raw FASTQ files, BAMs, genome indices and R objects (`.rds`) are not in the repository because of their size. Scripts 13 to 16 run directly from the files that are included; scripts 15 and 16 download the external datasets (GSE153960, GSE190442) into `data/external/`.
+Raw FASTQ files, BAMs, genome indices and R objects (`.rds`) are not in the repository because of their size. Scripts 13 to 16 run directly from the files that are included (script 17 needs the STAR output in `aligned/`); scripts 15 and 16 download the external datasets (GSE153960, GSE190442) into `data/external/`.
 
 ## Limitations
 
 - Small sample (n = 12) with unbalanced groups and sex (ALS 5M/3F, controls 1M/3F).
 - RIN and PMI differ between groups and are partly confounded with condition.
+- Donor ID ranges do not overlap between groups (ALS 5724-6350, controls 13085-13446), which may point to different tissue sources or collection periods; such a factor would be fully confounded with disease status.
 - HOXC genes are strongly "up" in 7/8 ALS samples but near zero in controls, which may reflect spinal cord sampling level rather than disease.
 - Bulk tissue: neuronal loss and glial/immune infiltration change cell composition. Deconvolution shows a large loss of motor neurons and a shift towards glia in ALS; about half of the DEGs disappear after adjusting for neuron and microglia proportions. The reference is lumbar cord from organ donors (single nuclei), the bulk is cervical post-mortem tissue (total RNA), so proportions are approximate.
 - A coherent ribosomal-protein shift (GSEA) has unclear cause (biology vs RNA quality or normalisation) and is not interpreted as increased translation.

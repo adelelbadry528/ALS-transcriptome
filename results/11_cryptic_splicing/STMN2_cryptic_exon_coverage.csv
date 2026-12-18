@@ -1,0 +1,13 @@
+"sample","condition","cryptic_2a_reads","intron1_background_reads","cryptic_per_100M","cryptic_over_background"
+"SRR32032813","ALS",0,2,0,0.33
+"SRR32032814","ALS",12,1,17.7,6.5
+"SRR32032815","ALS",6,6,9.1,1
+"SRR32032816","ALS",8,3,12.3,2.25
+"SRR32032817","ALS",10,1,15.3,5.5
+"SRR32032818","ALS",8,0,12.7,9
+"SRR32032819","ALS",2,4,3.2,0.6
+"SRR32032820","ALS",6,4,9.2,1.4
+"SRR32032821","Control",9,9,13.2,1
+"SRR32032822","Control",8,8,12.3,1
+"SRR32032823","Control",17,8,26.4,2
+"SRR32032824","Control",10,20,15.7,0.52

@@ -32,3 +32,6 @@ scripts/utils/
 
 # External datasets (downloaded by the scripts)
 data/external/
+
+# Word version of the report (Markdown version is reports/project_report.md)
+reports/*.docx
