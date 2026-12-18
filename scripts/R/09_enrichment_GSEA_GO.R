@@ -4,7 +4,7 @@
 # Genes: tested (padj and stat not NA), strict 1-to-1 ENSEMBL<->ENTREZ mapping. NEW output folder.
 suppressPackageStartupMessages({ library(clusterProfiler); library(org.Hs.eg.db) })
 
-proj    <- "D:/ALS_transcriptome_project"
+proj    <- here::here()
 out_dir <- file.path(proj, "results/04_enrichment/GSEA_GO")
 alpha   <- 0.05
 

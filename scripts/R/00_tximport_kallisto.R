@@ -4,7 +4,7 @@
 # Re-running stops at the output-folder check below (folder is not empty) so nothing is overwritten.
 # Output folder: results/kallisto_tximport
 
-setwd("D:/ALS_transcriptome_project")
+setwd(here::here())  # project root (folder with the .Rproj / .here file)
 
 suppressPackageStartupMessages({
   library(tximport)

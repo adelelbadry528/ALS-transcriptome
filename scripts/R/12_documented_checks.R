@@ -7,7 +7,7 @@
 suppressPackageStartupMessages(library(DESeq2))
 options(width = 200)
 
-proj    <- "D:/ALS_transcriptome_project"
+proj    <- here::here()
 out_dir <- file.path(proj, "results/06_checks")
 if (dir.exists(out_dir) && length(list.files(out_dir)) > 0)
   stop("Output folder not empty, stopping to avoid overwriting: ", out_dir)

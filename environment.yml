@@ -1,0 +1,21 @@
+# Command-line tools used for QC, alignment and quantification (Ubuntu / WSL2).
+# Create with:  conda env create -f environment.yml
+# Full package list of the original environment: reports/EGCB_conda_packages.txt
+name: als-rnaseq
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11.6
+  - sra-tools=3.4.1
+  - fastqc=0.12.1
+  - multiqc=1.35
+  - star=2.7.11b
+  - samtools=1.23.1
+  - kallisto=0.51.1
+  - gffread=0.12.7
+  - rseqc=5.0.4
+  - subread=2.1.1
+  - seqkit=2.13.0
+  - ucsc-gtftogenepred
+  - ucsc-genepredtobed

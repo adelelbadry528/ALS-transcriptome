@@ -1,0 +1,205 @@
+Genes with a unique symbol: 25958 
+Markers found in the data (of 50 per type):
+ast end mic neu oli opc 
+ 44  46  46  46  44  31 
+      markers cell
+1       GPR98  ast
+2        AQP4  ast
+3      BMPR1B  ast
+4      ETNPPL  ast
+5        GJB6  ast
+6        GJA1  ast
+7       FGFR3  ast
+8    SLC25A18  ast
+9      SLC1A2  ast
+10       SDC4  ast
+11       GFAP  ast
+12      EDNRB  ast
+13 RNF219-AS1  ast
+14  LINC00499  ast
+15    ALDH1L1  ast
+16     CHI3L1  ast
+17     CLDN10  ast
+18        AGT  ast
+19    SLCO1C1  ast
+20     SLC4A4  ast
+ [1] "AQP4"      "BMPR1B"    "ETNPPL"    "GJB6"      "GJA1"      "FGFR3"    
+ [7] "SLC25A18"  "SLC1A2"    "SDC4"      "GFAP"      "EDNRB"     "LINC00499"
+[13] "ALDH1L1"   "CHI3L1"    "CLDN10"    "AGT"       "SLCO1C1"   "SLC4A4"   
+[19] "GPAM"      "SLC14A1"   "IL33"      "ID4"       "ACSBG1"    "MLC1"     
+[25] "MGST1"     "SLC39A12"  "NCAN"      "ATP1B2"    "WIF1"      "PAPLN"    
+[31] "GPR37L1"   "CLU"       "RGS20"     "GLI3"      "PRSS35"    "SLC13A5"  
+[37] "P2RY1"     "EFEMP1"    "TPD52L1"   "SOX9"      "ACOT11"    "STON2"    
+[43] "SFXN5"     "BBOX1"     "GPC5"      "PRDM16"    "TRIL"      "A2ML1"    
+[49] "ELOVL2"    "SLC7A10"  
+ [1] "APOLD1"  "CD34"    "TGM2"    "IFI27"   "IFITM1"  "TM4SF1"  "ITIH5"  
+ [8] "SELE"    "CFH"     "TM4SF18" "MECOM"   "VWF"     "ANXA3"   "ITGA1"  
+[15] "CYSLTR2" "ABCB1"   "ABCG2"   "ATP10A"  "EDN3"    "ERG"     "SLC6A12"
+[22] "HIGD1B"  "PODXL"   "MYCT1"   "EBF1"    "EMCN"    "CLDN5"   "NOSTRIN"
+[29] "ESAM"    "PTPRB"   "TBX3"    "PALMD"   "LEF1"    "GNG11"   "CDH5"   
+[36] "LRRC32"  "SEMA3G"  "OMD"     "FN1"     "CYYR1"   "CFI"     "ADCY4"  
+[43] "RGS5"    "COBLL1"  "SYNE2"   "IL1RL1"  "BGN"     "SMOC2"   "VCAM1"  
+[50] "IGF2"   
+ [1] "CCL3"      "CCL3L3"    "CCL4"      "ITGAX"     "CD74"      "C1QB"     
+ [7] "FOLR2"     "TLR1"      "SLA"       "DHRS9"     "P2RX4"     "ARHGAP25" 
+[13] "KBTBD8"    "TNFSF18"   "IL1A"      "HLA-DPA1"  "HAVCR2"    "MSR1"     
+[19] "FPR1"      "PLEK"      "PIK3AP1"   "C3AR1"     "TREM2"     "CD14"     
+[25] "CD300A"    "C3"        "VSIG4"     "OLR1"      "PTPRC"     "LCP1"     
+[31] "PTAFR"     "NLRP3"     "TLR2"      "CD83"      "PTPN6"     "LINC01141"
+[37] "PIK3CG"    "SAMSN1"    "DOCK8"     "KLHL6"     "SLC2A5"    "HLA-DMA"  
+[43] "ATP8B4"    "IGSF6"     "CCR5"      "BCL2A1"    "TRIB1"     "GPR183"   
+[49] "THEMIS2"   "MPEG1"    
+ [1] "SYNPR"      "RELN"       "CNR1"       "GAD2"       "OPRK1"     
+ [6] "GABRB2"     "RAB3C"      "SYT1"       "KCNC2"      "ZMAT4"     
+[11] "RIMBP2"     "CHGB"       "GABRA1"     "MYT1L"      "GAD1"      
+[16] "PTHLH"      "TAC3"       "OLFM3"      "ARL4C"      "TAC1"      
+[21] "GABBR2"     "SCG2"       "ZCCHC12"    "GALNTL6"    "SERTM1"    
+[26] "STMN2"      "VWC2L"      "VSTM2A-OT1" "SNAP25"     "INA"       
+[31] "SRRM4"      "GDA"        "PLCXD3"     "SYT4"       "PGM2L1"    
+[36] "KIT"        "SCN8A"      "PCSK2"      "ENTPD3"     "GPR83"     
+[41] "RYR2"       "KCNQ5"      "KCNJ3"      "STXBP5L"    "RTN1"      
+[46] "FRMPD4"     "GABRG2"     "SV2C"       "CAMKV"      "ZNF804A"   
+ [1] "UGT8"      "PLP1"      "ERMN"      "CNDP1"     "CLDN11"    "MAG"      
+ [7] "CDH19"     "TF"        "FOLH1"     "KLK6"      "CNTN2"     "MOBP"     
+[13] "SH3TC2"    "ST18"      "ERBB3"     "MYRF"      "MOG"       "CLCA4"    
+[19] "SLAIN1"    "OPALIN"    "CNP"       "ENPP2"     "CYB5R2"    "HHIP"     
+[25] "QDPR"      "CTNNA3"    "PAIP2B"    "LDB3"      "ANLN"      "GJB1"     
+[31] "LINC00844" "LPAR1"     "CLDND1"    "CARNS1"    "PIP4K2A"   "BCAS1"    
+[37] "TMEM144"   "SOX2-OT"   "CREB5"     "MBP"       "SLC5A11"   "ZNF488"   
+[43] "PLCL1"     "NINJ2"     "CD22"      "KCNH8"     "FA2H"      "CERCAM"   
+[49] "TRIM59"    "RHOU"     
+ [1] "HAS2"       "GALR1"      "NFYA"       "TGFA"       "MMRN1"     
+ [6] "CRISPLD1"   "XYLT1"      "TNR"        "FPGT"       "CA10"      
+[11] "DISC1-IT1"  "TMEM64"     "MEGF11"     "MAMDC2"     "PDGFRA"    
+[16] "LUZP2"      "CDH19"      "LRRK2"      "ZSCAN12"    "PARP15"    
+[21] "GPSM2"      "CTPS2"      "LRRN1"      "PCDH15"     "KLHL18"    
+[26] "CLEC2D"     "BCHE"       "BLM"        "POLQ"       "DLEU1"     
+[31] "MMP16"      "KIF18A"     "NTNG1"      "BEST3"      "BIN2"      
+[36] "STON1"      "LAMB4"      "ABCA11P"    "LRRC34"     "WIPF1"     
+[41] "LIPG"       "SLC8A1-AS1" "KBTBD2"     "ADAM20"     "RARRES1"   
+[46] "CREB5"      "ZNF471"     "PTGS1"      "ZNF235"     "OTOGL"     
+           AQP4     BMPR1B     ETNPPL      GJB6       GJA1     FGFR3   SLC25A18
+[1,] -0.9461165 -0.8870975 -0.5821223 0.7509339 -0.7066477 0.4450593 -0.6689536
+       SLC1A2      SDC4       GFAP      EDNRB   LINC00499    ALDH1L1     CHI3L1
+[1,] 0.466227 -0.799528 -0.8768015 -0.4921009 -0.01902323 -0.7441239 -0.8693117
+       CLDN10       AGT    SLCO1C1     SLC4A4       GPAM    SLC14A1       IL33
+[1,] 0.200127 -0.774449 -0.9233425 -0.8114097 -0.2401333 -0.7075763 -0.9142663
+            ID4     ACSBG1       MLC1      MGST1  SLC39A12      NCAN     ATP1B2
+[1,] -0.4967023 -0.8762992 -0.8644908 -0.9653706 0.1804331 0.3312489 -0.7858421
+          WIF1     PAPLN    GPR37L1        CLU      RGS20       GLI3     PRSS35
+[1,] 0.7014785 -0.385845 -0.3202766 -0.9707293 -0.8266229 -0.2849021 -0.1859532
+       SLC13A5      P2RY1    EFEMP1    TPD52L1       SOX9    ACOT11      STON2
+[1,] 0.8894348 -0.3060708 -0.783725 -0.2926155 -0.9286233 0.1727478 -0.7886396
+         SFXN5      BBOX1      GPC5     PRDM16       TRIL      A2ML1     ELOVL2
+[1,] 0.2105128 -0.8573564 0.5599748 -0.3984677 -0.5297437 -0.7289511 -0.5870659
+       SLC7A10
+[1,] 0.8455652
+         APOLD1      CD34       TGM2     IFI27     IFITM1     TM4SF1     ITIH5
+[1,] -0.6819372 0.3563599 -0.6702469 0.2481302 -0.7763538 -0.7356176 0.7259075
+           SELE        CFH       TM4SF18     MECOM        VWF      ANXA3
+[1,] -0.4744316 -0.5891604 -0.0002595054 0.3616818 -0.4041208 -0.4844092
+           ITGA1   CYSLTR2     ABCB1    ABCG2   ATP10A      EDN3         ERG
+[1,] -0.01852825 0.6343866 0.4223318 0.841716 0.516671 0.8398028 -0.09954111
+       SLC6A12    HIGD1B      PODXL    MYCT1      EBF1      EMCN      CLDN5
+[1,] 0.7987365 0.7816329 -0.1045871 0.652834 0.6932368 0.1165368 -0.2688645
+       NOSTRIN     ESAM     PTPRB        TBX3      PALMD      LEF1      GNG11
+[1,] 0.1958301 0.202774 0.7038449 -0.03148285 -0.2710792 0.5308776 0.05861388
+           CDH5     LRRC32    SEMA3G        OMD        FN1    CYYR1        CFI
+[1,] -0.6145926 -0.7011409 0.4604852 -0.2462099 -0.2519993 0.243878 -0.8017135
+          ADCY4      RGS5     COBLL1      SYNE2     IL1RL1        BGN    SMOC2
+[1,] -0.3536503 0.7758102 0.03516043 -0.4888959 -0.9396401 -0.1105137 0.219901
+          VCAM1       IGF2
+[1,] -0.2866947 -0.3612909
+         CCL3    CCL3L3      CCL4     ITGAX      CD74      C1QB     FOLR2
+[1,] 0.411521 0.2165978 0.7754224 0.9525731 0.9730487 0.9818798 0.7475395
+          TLR1       SLA     DHRS9     P2RX4  ARHGAP25     KBTBD8    TNFSF18
+[1,] 0.9842512 0.9075375 0.5438839 0.8858617 0.9184383 -0.2771647 -0.1554545
+          IL1A  HLA-DPA1    HAVCR2      MSR1      FPR1      PLEK   PIK3AP1
+[1,] 0.6772056 0.9704446 0.9887462 0.9419942 0.9045366 0.9651108 0.9835449
+         C3AR1     TREM2      CD14    CD300A        C3     VSIG4      OLR1
+[1,] 0.9789355 0.9725616 0.9419166 0.9787018 0.9802069 0.8595388 0.9367476
+         PTPRC      LCP1     PTAFR     NLRP3      TLR2      CD83     PTPN6
+[1,] 0.9807049 0.9637071 0.9426748 0.8750836 0.9129868 0.0601488 0.9742046
+      LINC01141    PIK3CG    SAMSN1     DOCK8     KLHL6    SLC2A5   HLA-DMA
+[1,] -0.1726133 0.9560461 0.9771741 0.9037436 0.8820477 0.9385996 0.9397715
+       ATP8B4     IGSF6      CCR5    BCL2A1     TRIB1    GPR183   THEMIS2
+[1,] 0.850352 0.8654836 0.9522765 0.9595844 0.8507221 0.7224174 0.8642606
+         MPEG1
+[1,] 0.6344825
+          SYNPR       RELN       CNR1       GAD2      OPRK1     GABRB2
+[1,] -0.9887091 0.02544066 -0.4568123 -0.9810044 -0.9749268 -0.9360859
+          RAB3C       SYT1      KCNC2      ZMAT4     RIMBP2       CHGB
+[1,] -0.9928068 -0.9934236 -0.9906859 -0.9752718 -0.7508991 -0.9859438
+         GABRA1      MYT1L       GAD1      PTHLH       TAC3      OLFM3
+[1,] -0.9935977 -0.9933742 -0.9740453 -0.2771892 -0.8416131 -0.9807499
+          ARL4C      TAC1     GABBR2       SCG2   ZCCHC12    GALNTL6    SERTM1
+[1,] -0.2938493 -0.986802 -0.9914878 -0.9652984 -0.990474 -0.9120734 -0.983295
+          STMN2      VWC2L VSTM2A-OT1     SNAP25        INA      SRRM4
+[1,] -0.9948384 -0.9704089 -0.9537689 -0.9980764 -0.9944641 -0.9864923
+            GDA     PLCXD3       SYT4     PGM2L1        KIT      SCN8A
+[1,] -0.8069882 -0.3174215 -0.9951407 -0.6542608 -0.3914704 -0.9891753
+          PCSK2     ENTPD3      GPR83       RYR2      KCNQ5      KCNJ3
+[1,] -0.9826545 -0.9716657 -0.8963529 -0.9690526 -0.8508712 -0.9364323
+        STXBP5L       RTN1     FRMPD4     GABRG2       SV2C      CAMKV
+[1,] -0.4508652 -0.8552103 -0.9962753 -0.9926325 -0.9849721 -0.9712036
+        ZNF804A
+[1,] -0.9787446
+           UGT8       PLP1       ERMN     CNDP1    CLDN11        MAG     CDH19
+[1,] -0.8167878 -0.6924208 -0.8426846 -0.805954 0.2378864 -0.7935402 0.4840306
+             TF      FOLH1       KLK6      CNTN2       MOBP    SH3TC2
+[1,] -0.7644869 -0.9214107 -0.5503717 -0.7015992 -0.7081141 -0.664028
+           ST18      ERBB3       MYRF        MOG      CLCA4     SLAIN1
+[1,] -0.7304409 -0.7329284 -0.8803507 -0.8355977 -0.6526068 -0.4550201
+         OPALIN        CNP     ENPP2     CYB5R2       HHIP       QDPR    CTNNA3
+[1,] -0.8175682 -0.7293829 -0.834194 -0.5319732 -0.7887435 -0.7197176 0.5742253
+         PAIP2B       LDB3       ANLN       GJB1 LINC00844     LPAR1    CLDND1
+[1,] -0.5750153 -0.9464966 -0.8031141 -0.7113331 0.3399419 0.3216157 0.1073049
+         CARNS1    PIP4K2A      BCAS1    TMEM144    SOX2-OT      CREB5
+[1,] -0.8815812 -0.1392844 -0.6740033 -0.2326061 -0.7882389 -0.6267367
+            MBP    SLC5A11    ZNF488      PLCL1      NINJ2      CD22      KCNH8
+[1,] -0.5402827 -0.7090365 -0.493943 -0.7412656 -0.8716361 -0.528021 -0.6057536
+           FA2H     CERCAM     TRIM59       RHOU
+[1,] -0.7709544 -0.6543849 -0.8052227 -0.4487816
+           HAS2     GALR1       NFYA        TGFA      MMRN1   CRISPLD1
+[1,] -0.4745396 0.7156665 -0.5075837 -0.04681452 -0.5630243 -0.6505067
+         XYLT1         TNR      FPGT      CA10  DISC1-IT1     TMEM64     MEGF11
+[1,] 0.4142066 -0.08422673 -0.150697 0.8816196 -0.6205357 -0.2357553 -0.1533328
+         MAMDC2    PDGFRA     LUZP2      CDH19      LRRK2    ZSCAN12     PARP15
+[1,] -0.4108062 0.4493322 0.3122606 -0.6218642 -0.8391306 -0.5205287 -0.8626129
+         GPSM2      CTPS2     LRRN1    PCDH15    KLHL18     CLEC2D      BCHE
+[1,] 0.7991375 -0.8097213 0.7728342 0.6172726 0.2381108 -0.7253305 0.2346975
+            BLM       POLQ      DLEU1     MMP16     KIF18A     NTNG1      BEST3
+[1,] -0.2011057 -0.5167992 -0.6746259 0.2822673 -0.4705721 0.1226356 -0.7895261
+           BIN2     STON1      LAMB4   ABCA11P     LRRC34      WIPF1       LIPG
+[1,] -0.8440237 -0.780367 -0.1520558 0.2109179 -0.6319693 -0.2986738 -0.1827566
+     SLC8A1-AS1    KBTBD2    ADAM20    RARRES1     CREB5    ZNF471      PTGS1
+[1,] -0.3178721 0.1055503 0.6870376 -0.6861798 0.4955449 0.5629562 -0.8645788
+       ZNF235     OTOGL
+[1,] 0.107973 0.1933648
+
+=== Cell-type scores, ALS vs Control (Wilcoxon) ===
+        cell_type median_ALS median_Control       p     FDR
+       Astrocytes      0.184         -0.400 0.00404 0.00485
+      Endothelial     -0.229          0.323 0.00404 0.00485
+        Microglia      0.229         -0.356 0.00404 0.00485
+          Neurons     -0.177          0.361 0.00404 0.00485
+ Oligodendrocytes     -0.106          0.286 0.00808 0.00808
+             OPCs      0.196         -0.404 0.00404 0.00485
+
+Correlation of scores with condition (ALS = 1): neurons -0.93 | microglia 0.86 
+
+DEGs main model: 5706 | adjusted for neuron + microglia scores: 257 (up 169 / down 88 ) | shared: 145 
+
+=== Key genes, main vs composition-adjusted model ===
+   gene main_log2FC main_padj adj_log2FC adj_padj
+   CHAT       -2.42   1.4e-15      -2.01     0.24
+  STMN2       -3.09   9.9e-14       0.03     1.00
+   NEFL       -3.13   3.1e-14      -0.27     0.94
+   CCL2        3.59   1.0e-05       1.04     0.93
+ CHI3L2        4.17   3.0e-08       3.43     0.44
+ S100A9        4.51   3.9e-11       1.54     0.82
+   SPP1        1.32   3.1e-04      -1.38     0.13
+  RIPK1        0.55   5.4e-04       0.36     0.86
+  RIPK3        1.50   1.5e-05       0.18     0.97
+  HOXC8        7.22   7.3e-11       1.34     0.93
+ HOXC10        8.53   5.3e-10       2.42     0.85

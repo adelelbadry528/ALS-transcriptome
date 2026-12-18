@@ -2,7 +2,7 @@
 # Checks the sex listed in metadata_extended.csv against sex-gene expression (XIST, Y-linked genes)
 # and shows how PC2 of the STAR PCA relates to sex. Output: results/01_exploratory/sex_check.tsv
 
-setwd("D:/ALS_transcriptome_project")
+setwd(here::here())  # project root (folder with the .Rproj / .here file)
 
 out_file <- "results/01_exploratory/sex_check.tsv"
 if (file.exists(out_file)) stop("Output file already exists; stopping to avoid overwriting")

@@ -1,0 +1,5 @@
+"model","total","up","down","wald_r_vs_main","shared_DEGs","opposite_direction"
+"main (~ sex + condition)",5706,2844,2862,1,5706,0
+"SVA ~SV1 + SV2 + sex + condition",4802,2509,2293,0.967,4365,0
+"RUVg_k1 ~W1 + sex + condition",5951,2939,3012,0.995,5652,0
+"RUVg_k2 ~W1 + W2 + sex + condition",5969,2937,3032,0.985,5554,0

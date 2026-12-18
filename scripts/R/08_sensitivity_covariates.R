@@ -3,7 +3,7 @@
 # Reads saved dds + main results only; writes to a NEW folder; main results are untouched.
 suppressPackageStartupMessages(library(DESeq2))
 
-proj    <- "D:/ALS_transcriptome_project"
+proj    <- here::here()
 out_dir <- file.path(proj, "results/02_DESeq2_sensitivity_covariates")
 thr <- 0.585; alpha <- 0.05
 expected_main <- c(STAR = 5706, kallisto = 5253)

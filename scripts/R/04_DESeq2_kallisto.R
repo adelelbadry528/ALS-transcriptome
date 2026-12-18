@@ -3,7 +3,7 @@
 # Design: ~ sex + condition (reference levels: Control, Female).
 # Output folder: results/02_DESeq2/kallisto
 
-setwd("D:/ALS_transcriptome_project")
+setwd(here::here())  # project root (folder with the .Rproj / .here file)
 
 suppressPackageStartupMessages({
   library(DESeq2)

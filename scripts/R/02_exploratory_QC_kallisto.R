@@ -3,7 +3,7 @@
 # library sizes, filtering, VST, PCA, heatmaps.
 # Output folder: results/01_exploratory/kallisto
 
-setwd("D:/ALS_transcriptome_project")
+setwd(here::here())  # project root (folder with the .Rproj / .here file)
 
 suppressPackageStartupMessages({
   library(DESeq2)

@@ -3,7 +3,7 @@
 # (the unshrunken estimate) for the axis AND for the DEG colouring
 # (padj < 0.05 & |log2FC| >= 0.585). Original plots are kept; new ones get a _v2 suffix.
 
-setwd("D:/ALS_transcriptome_project")
+setwd(here::here())  # project root (folder with the .Rproj / .here file)
 suppressPackageStartupMessages(library(ggplot2))
 
 make_de_plots <- function(res_file, out_dir, tag) {

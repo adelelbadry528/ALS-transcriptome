@@ -1,0 +1,73 @@
+GEO samples: 1838 
+Tissues:
+
+              Cerebellum           Cortex Frontal     Spinal Cord Cervical 
+                     331                      327                      258 
+      Spinal Cord Lumbar     Cortex Motor Lateral      Cortex Motor Medial 
+                     239                      137                      137 
+         Cortex Temporal         Cortex Occipital     Spinal Cord Thoracic 
+                     102                       96                       82 
+Cortex Motor Unspecified              Hippocampus           Cortex Sensory 
+                      74                       53                        2 
+Groups:
+
+                              ALS Spectrum MND 
+                                          1012 
+ALS Spectrum MND, Other Neurological Disorders 
+                                           278 
+                      Non-Neurological Control 
+                                           288 
+                                     Other MND 
+                                             4 
+                  Other Neurological Disorders 
+                                           234 
+                  Other Neurological DIsorders 
+                                             8 
+                                      Pre-fALS 
+                                             3 
+        Pre-fALS, Other Neurological Disorders 
+                                             7 
+                                       Unknown 
+                                             4 
+
+Count matrix: 58929 genes x 1659 samples; first IDs: ENSG00000000003.14 ENSG00000000005.6 | CGND-HRA-01288-2 CGND-HRA-00257-2 CGND-HRA-00278-2 
+Count columns matched to GEO metadata: 1659 of 1659 
+
+Selected cervical spinal cord samples (one per donor):
+         
+          GPL16791 GPL24676
+  Control       12       29
+  ALS           50      105
+
+Inferred sex:
+        
+         Control ALS
+  Female      21  75
+  Male        20  80
+
+Design: ~platform + sex + condition | genes after filter: 20418 
+External DEGs (padj < 0.05 & |log2FC| >= 0.585): 2665 (up 1065 / down 1600 )
+
+=== Concordance with this study ===
+Genes tested in both: 18839 
+log2FC correlation, all shared genes: Pearson 0.51 | Spearman 0.526 
+log2FC correlation, our DEGs: Pearson 0.666 
+Our DEGs with the same direction externally: 3787 of 4522 (83.7%) 
+Our DEGs replicated (external padj < 0.05, same direction): 2714 of 4522 (60.0%) 
+   up : same direction 84.5% | replicated 66.2% 
+   down : same direction 82.8% | replicated 52.8% 
+
+=== Key genes ===
+   gene this_study_log2FC this_study_padj GSE153960_log2FC GSE153960_padj
+   CHAT             -2.42         1.4e-15            -0.48        1.7e-01
+  STMN2             -3.09         9.9e-14            -0.43        1.3e-01
+   NEFL             -3.13         3.1e-14            -0.62        4.6e-02
+   CCL2              3.59         1.0e-05             1.00        2.1e-05
+ CHI3L2              4.17         3.0e-08             0.68        1.2e-02
+ S100A9              4.51         3.9e-11             0.20        5.2e-01
+   SPP1              1.32         3.1e-04             0.40        4.2e-03
+  RIPK1              0.55         5.4e-04             0.13        1.2e-02
+  RIPK3              1.50         1.5e-05             0.34        4.8e-03
+   MLKL              0.92         4.2e-02            -0.30        4.7e-02
+  HOXC8              7.22         7.3e-11             0.46        3.6e-02
+ HOXC10              8.53         5.3e-10             0.55        3.4e-02

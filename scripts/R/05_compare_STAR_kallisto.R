@@ -3,7 +3,7 @@
 # Concordance between the STAR and kallisto DESeq2 analyses (same design, same thresholds).
 # Output folder: results/03_comparison
 
-setwd("D:/ALS_transcriptome_project")
+setwd(here::here())  # project root (folder with the .Rproj / .here file)
 
 out_dir <- "results/03_comparison"
 if (dir.exists(out_dir) && length(list.files(out_dir)) > 0) {

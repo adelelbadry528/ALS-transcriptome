@@ -4,7 +4,7 @@
 # ORA universe = tested genes with 1-to-1 ENTREZ. NEW output folder. NA rows are excluded from all counts.
 suppressPackageStartupMessages({ library(clusterProfiler); library(org.Hs.eg.db); library(ReactomePA) })
 
-proj    <- "D:/ALS_transcriptome_project"
+proj    <- here::here()
 out_dir <- file.path(proj, "results/04_enrichment/Reactome")
 thr <- 0.585; alpha <- 0.05
 

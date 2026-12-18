@@ -2,7 +2,7 @@
 # Recomputes the GSEA summary from the saved full tables, excluding rows with NA p.adjust/NES.
 # Reason: the summary written by 09_enrichment_GSEA_GO.R counted NA rows (2-3 empty rows per table).
 # Does not modify 09, GSEA_summary.txt or the *_full.tsv tables.
-proj  <- "D:/ALS_transcriptome_project"
+proj  <- here::here()
 d     <- file.path(proj, "results/04_enrichment/GSEA_GO")
 out   <- file.path(d, "GSEA_summary_corrected.txt")
 alpha <- 0.05

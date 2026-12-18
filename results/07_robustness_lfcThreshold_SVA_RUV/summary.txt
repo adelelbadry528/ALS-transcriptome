@@ -1,0 +1,63 @@
+Genes after filter: 26026 
+
+Main model DEGs (padj < 0.05 & |log2FC| >= 0.585, post-hoc cut-off):
+total    up  down 
+ 5706  2844  2862 
+
+=== A. lfcThreshold test (H0: |log2FC| <= 0.585) ===
+Significant genes: 2051 (up 889 / down 1162 )
+Also DEGs by the post-hoc rule: 2051 of 2051 | post-hoc DEGs not passing the formal test: 3655 
+
+=== B1. svaseq ===
+num.sv estimate: 3 | used: 2 
+Number of significant surrogate variables is:  2 
+Iteration (out of 5 ):1  2  3  4  5  Correlation of SVs with condition, sex, RIN, PMI:
+      ALS  male   RIN  PMI
+SV1 -0.22  0.23  0.02 0.32
+SV2 -0.44 -0.35 -0.02 0.41
+
+=== B2. RUVg ===
+Correlation of W1/W2 with condition, sex, RIN, PMI:
+     ALS  male   RIN  PMI
+W1 -0.18 -0.49 -0.02 0.01
+W2 -0.09 -0.14 -0.22 0.26
+
+=== Model comparison (DEG = padj < 0.05 & |log2FC| >= 0.585) ===
+                              model total   up down wald_r_vs_main shared_DEGs
+           main (~ sex + condition)  5706 2844 2862          1.000        5706
+   SVA ~SV1 + SV2 + sex + condition  4802 2509 2293          0.967        4365
+      RUVg_k1 ~W1 + sex + condition  5951 2939 3012          0.995        5652
+ RUVg_k2 ~W1 + W2 + sex + condition  5969 2937 3032          0.985        5554
+ opposite_direction
+                  0
+                  0
+                  0
+                  0
+
+=== Key genes ===
+   gene main_log2FC main_padj SVA_log2FC SVA_padj RUVg_k1_log2FC RUVg_k1_padj
+   CHAT       -2.42   1.4e-15      -2.43  5.2e-12          -2.39      5.3e-17
+  STMN2       -3.09   9.9e-14      -2.70  1.5e-16          -3.09      2.7e-13
+   NEFL       -3.13   3.1e-14      -2.80  3.2e-15          -3.13      2.4e-14
+   CCL2        3.59   1.0e-05       2.83  2.2e-03           3.56      2.8e-05
+ CHI3L2        4.17   3.0e-08       3.47  6.4e-09           4.21      2.6e-12
+ S100A9        4.51   3.9e-11       4.35  1.0e-07           4.40      9.0e-19
+   SPP1        1.32   3.1e-04       0.77  5.5e-04           1.31      4.6e-04
+  RIPK1        0.55   5.4e-04       0.52  1.1e-02           0.55      7.5e-04
+  RIPK3        1.50   1.5e-05       1.07  1.7e-04           1.50      2.1e-06
+   MLKL        0.92   4.2e-02       0.97  2.5e-02           0.81      1.8e-02
+  HOXC8        7.22   7.3e-11       6.68  2.0e-07           7.23      1.2e-10
+ HOXC10        8.53   5.3e-10       7.90  1.8e-07           8.52      1.9e-09
+ RUVg_k2_log2FC RUVg_k2_padj
+          -2.39      4.0e-17
+          -3.15      6.2e-29
+          -3.18      3.1e-31
+           3.57      6.3e-05
+           4.21      2.8e-11
+           4.39      1.5e-12
+           1.26      6.8e-09
+           0.56      1.1e-03
+           1.48      1.8e-08
+           0.81      1.8e-02
+           7.20      5.3e-10
+           8.41      4.4e-09

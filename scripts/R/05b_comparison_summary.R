@@ -2,7 +2,7 @@
 # Numeric summary of the STAR vs kallisto concordance. Read-only on the DESeq2 results;
 # writes ONE text file: results/03_comparison/STAR_vs_kallisto_summary.txt (also printed on screen).
 
-setwd("D:/ALS_transcriptome_project")
+setwd(here::here())  # project root (folder with the .Rproj / .here file)
 
 out_file <- "results/03_comparison/STAR_vs_kallisto_summary.txt"
 if (file.exists(out_file)) stop("Summary file already exists; stopping to avoid overwriting")

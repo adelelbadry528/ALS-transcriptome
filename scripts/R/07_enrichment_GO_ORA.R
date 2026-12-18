@@ -4,7 +4,7 @@
 # Background = tested genes (padj not NA) with a 1-to-1 ENSEMBL<->ENTREZ mapping.
 suppressPackageStartupMessages({ library(clusterProfiler); library(org.Hs.eg.db) })
 
-proj    <- "D:/ALS_transcriptome_project"
+proj    <- here::here()
 out_dir <- file.path(proj, "results/04_enrichment/GO_ORA")
 thr <- 0.585; alpha <- 0.05
 

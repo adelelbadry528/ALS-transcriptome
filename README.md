@@ -30,7 +30,24 @@ Reference: GRCh38 primary assembly + GENCODE v50. Statistics in R 4.6 / Biocondu
 - Filter: ≥ 10 counts in ≥ 4 samples. DEG = padj < 0.05 and |unshrunken log2FC| ≥ 0.585; apeglm-shrunken log2FC reported for plotting/ranking.
 - All 12 samples kept (PCA: PC1 tracks condition, PC2 tracks sex; sex confirmed with XIST / Y-chromosome genes).
 - Enrichment: GO BP over-representation and GSEA (clusterProfiler), Reactome ORA and GSEA (ReactomePA).
-- Sensitivity: covariate models with RIN, PMI and both (sample covariates from Table S1 of the original paper, `metadata_extended.csv`).
+- Sensitivity: covariate models with RIN, PMI and both (sample covariates from Table S1 of the original paper, `metadata_extended.csv`); formal lfcThreshold test; hidden-confounder models (SVA, RUVg); cell-type composition scores (BRETIGEA).
+- External validation: same model in an independent cohort (GSE153960, cervical spinal cord).
+
+## Robustness and validation
+
+| Check | Result |
+|---|---|
+| **Formal fold-change test** (`results(lfcThreshold = 0.585)`) | 2,051 genes pass H0: \|log2FC\| ≤ 0.585 (889 up / 1,162 down); all of them are also DEGs by the post-hoc rule. The post-hoc list (5,706) is the broader, less conservative set. |
+| **Hidden confounders: SVA** (2 surrogate variables) | 4,802 DEGs, 4,365 shared with the main model, Wald statistic r = 0.97, 0 genes change direction |
+| **Hidden confounders: RUVg** (k = 1, 2; 2,000 empirical control genes) | 5,951 / 5,969 DEGs, Wald statistic r = 0.995 / 0.985, 0 genes change direction |
+| **Cell-type composition** (BRETIGEA marker scores) | ALS samples have lower neuron, oligodendrocyte and endothelial scores and higher microglia, astrocyte and OPC scores (Wilcoxon FDR ≤ 0.008 for all six). Neuron and microglia scores correlate with disease status (r = −0.93 and 0.86), so composition and disease effects cannot be separated in this cohort: adding both scores to the model leaves 257 DEGs. |
+| **External validation**: NYGC ALS Consortium (GEO GSE153960), cervical spinal cord, 155 ALS vs 41 controls, one sample per donor | log2FC correlation r = 0.51 over 18,839 shared genes (0.67 over our DEGs); 83.7% of our DEGs change in the same direction and 60.0% replicate (padj < 0.05, same direction). CCL2, CHI3L2, SPP1, RIPK1, RIPK3 and NEFL replicate; CHAT and STMN2 go the same way but are not significant; S100A9 does not replicate, and MLKL is slightly lower in ALS there (padj 0.047). |
+
+The external cohort shows the same immune-up / neuronal-down pattern with smaller fold changes, as expected for a larger and more heterogeneous cohort sampled at different spinal levels.
+
+| | |
+|---|---|
+| ![External validation](results/09_external_validation_GSE153960/log2FC_this_study_vs_GSE153960.png) | ![Cell types](results/08_celltype_deconvolution/celltype_scores_boxplot.png) |
 
 ## Repository layout
 
@@ -38,12 +55,17 @@ Reference: GRCh38 primary assembly + GENCODE v50. Statistics in R 4.6 / Biocondu
 metadata.csv                 sample sheet (sample, condition), checked against GEO and SRA
 metadata_extended.csv        donor, sex, age, RIN, PMI (paper Table S1); see metadata_extended.README.txt
 SraRunTable.csv, SRR_Acc_List.txt, GSE287256_series_matrix.txt.gz   original public metadata
+environment.yml              conda environment for the command-line tools
+renv.lock                    exact R package versions (restore with renv::restore())
 counts/                      final STAR gene count matrix + provenance
 kallisto/qc/                 kallisto quantification QC
 qc/multiqc_report.html       FastQC / MultiQC of all 24 FASTQ files
-scripts/                     build_star_matrix.py, R/ (numbered analysis scripts 00-12), utils/, legacy/ (record of early helper scripts)
+scripts/pipeline/            FASTQ to counts: download, reference, FastQC, STAR, RSeQC, kallisto
+scripts/R/                   numbered analysis scripts 00-15
 results/                     kallisto_tximport, 01_exploratory, 02_DESeq2, 02_DESeq2_sensitivity_covariates,
-                             03_comparison, 04_enrichment, 05_figures, 06_checks
+                             03_comparison, 04_enrichment, 05_figures, 06_checks,
+                             07_robustness_lfcThreshold_SVA_RUV, 08_celltype_deconvolution,
+                             09_external_validation_GSE153960
 reports/                     mapping QC, software versions, conda package list, project report
 ```
 
@@ -56,14 +78,18 @@ reports/                     mapping QC, software versions, conda package list, 
 
 ## Reproducing
 
-Raw FASTQ files, BAMs, genome/transcriptome indices and R objects (`.rds`) are not included because of their size. Reads can be downloaded from SRA with `SRR_Acc_List.txt`. Starting from `counts/STAR_gene_counts_matrix.tsv` and the kallisto quantifications, run the scripts in `scripts/R/` in numerical order. Scripts use absolute paths from the original machine (`D:/ALS_transcriptome_project`); edit `project_dir` at the top of each script.
+1. Tools: `conda env create -f environment.yml`; R packages: `renv::restore()` (R 4.6, Bioconductor 3.23).
+2. FASTQ to counts: run `scripts/pipeline/01_*.sh` to `08_*.sh` from the project root (see `scripts/pipeline/README.md`).
+3. Statistics: open `ALS-transcriptome.Rproj` (or set the working directory to the project root) and run `scripts/R/` in numerical order. Paths are relative to the project root (`here` package).
+
+Raw FASTQ files, BAMs, genome indices and R objects (`.rds`) are not in the repository because of their size. Scripts 13 to 15 run directly from the files that are included; script 15 downloads the external dataset into `data/external/`.
 
 ## Limitations
 
 - Small sample (n = 12) with unbalanced groups and sex (ALS 5M/3F, controls 1M/3F).
 - RIN and PMI differ between groups and are partly confounded with condition.
 - HOXC genes are strongly "up" in 7/8 ALS samples but near zero in controls, which may reflect spinal cord sampling level rather than disease.
-- Bulk tissue: neuronal loss and glial/immune infiltration change cell composition, which drives part of the signal.
+- Bulk tissue: neuronal loss and glial/immune infiltration change cell composition. Marker-based scores show that composition tracks disease status almost perfectly here, so part of the differential expression reflects composition rather than changes within cells.
 - A coherent ribosomal-protein shift (GSEA) has unclear cause (biology vs RNA quality or normalisation) and is not interpreted as increased translation.
 
 ## Reference

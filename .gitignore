@@ -25,3 +25,10 @@ docs/archive/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Old helper scripts (replaced by scripts/pipeline/) and local housekeeping
+scripts/legacy/
+scripts/utils/
+
+# External datasets (downloaded by the scripts)
+data/external/

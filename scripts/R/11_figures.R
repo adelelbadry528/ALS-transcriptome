@@ -2,7 +2,7 @@
 # Final figures from saved results (no new analysis). Default sizes. NEW output folder.
 suppressPackageStartupMessages({ library(DESeq2); library(ggplot2) })
 
-proj    <- "D:/ALS_transcriptome_project"
+proj    <- here::here()
 out_dir <- file.path(proj, "results/05_figures")
 alpha <- 0.05; thr <- 0.585
 cols  <- c(ALS = "#B2182B", Control = "#2166AC")
