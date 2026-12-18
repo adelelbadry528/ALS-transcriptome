@@ -1,0 +1,3 @@
+tximport settings: type=kallisto, txOut=FALSE, countsFromAbundance=no, ignoreTxVersion=FALSE
+tx2gene: kallisto/tx2gene/gencode.v50.tx2gene.tsv (from gencode.v50.annotation.gtf)
+date: 2026-11-12 14:13:03.476959

@@ -1,0 +1,9 @@
+metadata_extended.csv
+Source: Zelic et al. (Sanofi), bioRxiv preprint 10.1101/2024.04.12.589201 (April 2024), Table S1
+"Control and ALS cervical spinal cord samples used for RNA sequencing" (donor, diagnosis, age, sex, RIN, PMI).
+Donor IDs were matched to the GEO sample titles of GSE287256 (e.g. 47_ALS (Donor ID 6350) = SRR32032813).
+Values were transcribed from the preprint text: VERIFY against the PDF, and check whether the final published version differs.
+Not included: sporadic vs familial status (GEO says the snRNA-seq series has 6 sporadic + 2 familial ALS; per-donor assignment unknown).
+metadata.csv (sample,condition) is unchanged and remains the verified sample sheet.
+
+Verification (2026-12-08): all 12 rows (donor_id, sex, age, rin, pmi_h) were compared with Table S1 of bioRxiv 10.1101/2024.04.12.589201 v1 (posted 2024-04-15) and matched. Not verified: the SRR-to-donor mapping (taken from GEO sample titles) and whether a later published version differs.

@@ -1,0 +1,13 @@
+sample	condition	source	library_size	source_file
+SRR32032813	ALS	STAR ReadsPerGene col4 (reverse)	41291278	aligned/SRR32032813/SRR32032813_ReadsPerGene.out.tab
+SRR32032814	ALS	STAR ReadsPerGene col4 (reverse)	46548794	aligned/SRR32032814/SRR32032814_ReadsPerGene.out.tab
+SRR32032815	ALS	STAR ReadsPerGene col4 (reverse), from rerun with --quantMode GeneCounts (counts file SHA256 84a73f203f7643afd801ea99506adec5af79c5e41497d66beb7b10ec55e6283e)	44668250	aligned/SRR32032815/SRR32032815_ReadsPerGene.out.tab
+SRR32032816	ALS	STAR ReadsPerGene col4 (reverse)	43356925	aligned/SRR32032816/SRR32032816_ReadsPerGene.out.tab
+SRR32032817	ALS	STAR ReadsPerGene col4 (reverse)	47558943	aligned/SRR32032817/SRR32032817_ReadsPerGene.out.tab
+SRR32032818	ALS	STAR ReadsPerGene col4 (reverse)	44499466	aligned/SRR32032818/SRR32032818_ReadsPerGene.out.tab
+SRR32032819	ALS	STAR ReadsPerGene col4 (reverse)	43896600	aligned/SRR32032819/SRR32032819_ReadsPerGene.out.tab
+SRR32032820	ALS	STAR ReadsPerGene col4 (reverse)	40461716	aligned/SRR32032820/SRR32032820_ReadsPerGene.out.tab
+SRR32032821	Control	STAR ReadsPerGene col4 (reverse)	43140159	aligned/SRR32032821/SRR32032821_ReadsPerGene.out.tab
+SRR32032822	Control	STAR ReadsPerGene col4 (reverse)	47907795	aligned/SRR32032822/SRR32032822_ReadsPerGene.out.tab
+SRR32032823	Control	STAR ReadsPerGene col4 (reverse)	41244717	aligned/SRR32032823/SRR32032823_ReadsPerGene.out.tab
+SRR32032824	Control	STAR ReadsPerGene col4 (reverse)	37377838	aligned/SRR32032824/SRR32032824_ReadsPerGene.out.tab

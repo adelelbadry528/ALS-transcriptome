@@ -1,0 +1,8 @@
+DESeq2 STAR: ALS vs Control
+input: counts/STAR_gene_counts_matrix.tsv (STAR ReadsPerGene column 4, reverse-stranded); metadata_extended.csv
+design: ~ sex + condition (reference levels: Control, Female); test: Wald; alpha = 0.05
+filter: >= 10 counts in >= 4 samples
+log2FC_shrunk = apeglm shrinkage; log2FoldChange = unshrunken estimate
+DEG definition: padj < 0.05 and |log2FoldChange (unshrunken)| >= 0.585 (also reported: padj only, |log2FC| >= 1)
+DESeq2 version: 1.52.0
+date: 2026-11-19 16:02:31.860811

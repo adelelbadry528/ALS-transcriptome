@@ -1,0 +1,8 @@
+DESeq2 kallisto: ALS vs Control
+input: results/kallisto_tximport/kallisto_txi_gene.rds (tximport, countsFromAbundance = no, length offsets via DESeqDataSetFromTximport); metadata_extended.csv
+design: ~ sex + condition (reference levels: Control, Female); test: Wald; alpha = 0.05
+filter: >= 10 counts in >= 4 samples (on the rounded estimated counts)
+log2FC_shrunk = apeglm shrinkage; log2FoldChange = unshrunken estimate
+DEG definition: padj < 0.05 and |log2FoldChange (unshrunken)| >= 0.585 (also reported: padj only, |log2FC| >= 1)
+DESeq2 version: 1.52.0
+date: 2026-11-19 22:38:34.095917

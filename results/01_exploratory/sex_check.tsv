@@ -1,0 +1,13 @@
+sample	condition	sex_metadata	log2cpm_XIST	log2cpm_Ygenes	sex_predicted	PC1	PC2	match
+SRR32032813	ALS	Male	1.8	5.55	Male	-33	3.8	TRUE
+SRR32032814	ALS	Female	9.03	0.09	Female	-17.6	-14.9	TRUE
+SRR32032815	ALS	Male	0.66	5.55	Male	-23	10.6	TRUE
+SRR32032816	ALS	Male	1.66	5.54	Male	-14.9	8.2	TRUE
+SRR32032817	ALS	Female	8.94	0.13	Female	-12.6	-15.8	TRUE
+SRR32032818	ALS	Male	0.6	5.34	Male	-13.9	11.1	TRUE
+SRR32032819	ALS	Female	9.1	0.04	Female	-13.5	-16.3	TRUE
+SRR32032820	ALS	Male	1.37	5.66	Male	-1.1	12.6	TRUE
+SRR32032821	Control	Female	9.4	0.06	Female	32.2	-8	TRUE
+SRR32032822	Control	Female	8.71	0	Female	31.1	-7.7	TRUE
+SRR32032823	Control	Female	9.3	0.29	Female	35.8	-5.3	TRUE
+SRR32032824	Control	Male	0.59	5.44	Male	30.6	21.7	TRUE

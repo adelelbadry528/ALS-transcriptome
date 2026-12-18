@@ -1,0 +1,6 @@
+SRR32032814 kallisto quantification provenance
+- Original run in kallisto/quant/SRR32032814/ (log: kallisto/logs/SRR32032814_quant.log) was run with sequence-specific bias correction and did not finish (log ends at "[em] quantifying the abundances ..."; no output files).
+- The completed run kallisto/quant_test/SRR32032814_no_bias/ used the same command as the other 11 samples
+  (kallisto quant -i kallisto/reference/gencode.v50.idx -t 4 --rf-stranded, kallisto 0.51.1, no --bias).
+- Its abundance.tsv, abundance.h5 and run_info.json were COPIED (cp -p) into kallisto/quant/SRR32032814/ on the date this file was created.
+- Original test files were left in place.

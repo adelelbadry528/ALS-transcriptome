@@ -1,0 +1,8 @@
+date: 2026-11-12T13:51:59+02:00
+STAR: 2.7.11b
+samtools: samtools 1.23.1
+kallisto: kallisto, version 0.51.1
+gffread: 0.12.7
+python: Python 3.11.6
+genome: GRCh38 primary assembly (reference/genome/GRCh38.primary_assembly.genome.fa)
+annotation: GENCODE v50 (reference/annotation/gencode.v50.annotation.gtf)

@@ -1,0 +1,51 @@
+genes tested in STAR: 26001   in kallisto: 30057   in both: 25038 
+
+=== concordance (genes tested in both) ===
+Pearson  log2FC   : 0.9406
+Spearman log2FC   : 0.9270
+Pearson  Wald stat: 0.9534
+
+=== DEG overlap (padj < 0.05 & |log2FC| >= 0.585, restricted to genes tested in both) ===
+STAR total: 5597    kallisto total: 4968 
+both: 4468    STAR only: 1129    kallisto only: 500 
+Jaccard: 0.7328
+shared DEGs, same direction: 4468    opposite direction: 0 
+up in both: 2321    down in both: 2147 
+
+=== shared DEGs with the largest log2FC disagreement (top 10) ===
+       gene_name baseMean_STAR log2FoldChange_STAR log2FoldChange_kallisto    padj_STAR
+         SUZ12P1     30.952683          -0.8918225               -6.785818 2.450550e-02
+           NSFP1     10.334424          -4.6481168               -9.715986 1.334406e-04
+       CNIH3-AS2     19.411928          -3.8589115               -1.099908 7.351448e-10
+            AQP9    126.367805           5.4102193                2.854477 6.162891e-07
+       LINC01123     19.509808          -3.5679466               -1.093955 4.830438e-08
+          NLRP12     50.604279           3.4798878                1.112320 1.069030e-08
+ ENSG00000237153     27.910876           3.3353741                1.002961 2.060979e-08
+           IL1RN     20.771095           3.9683692                1.734425 6.003377e-07
+         ONECUT3      8.223328          -3.9234298               -1.719628 9.197928e-05
+           ZMAT4    186.324199          -3.1036776               -0.992298 3.068493e-17
+ padj_kallisto
+  3.809669e-02
+  3.131982e-03
+  3.234154e-05
+  1.112704e-03
+  3.626877e-11
+  1.226240e-03
+  1.576888e-02
+  2.474735e-02
+  1.107163e-04
+  8.887837e-06
+
+=== key genes ===
+ gene_name log2FoldChange_STAR log2FoldChange_kallisto    padj_STAR padj_kallisto
+     KDM5D          -0.6064383              -0.2351051 2.388997e-01  8.545156e-01
+     HOXC8           7.2207145               7.4219481 7.259915e-11  2.628297e-11
+    CHI3L2           4.1671620               4.1705466 3.023467e-08  4.573937e-08
+      CHAT          -2.4193764              -1.9661887 1.360248e-15  1.325185e-06
+     STMN2          -3.0927558              -3.0400228 9.943538e-14  1.854488e-13
+      CCL2           3.5857706               3.6029808 1.049668e-05  1.906248e-05
+    RPS4Y1           0.4248447               0.3851055 2.004625e-01  5.661029e-01
+    S100A9           4.5093139               4.4966354 3.944561e-11  4.408684e-11
+    HOXC10           8.5260826               7.5362991 5.311402e-10  2.257710e-08
+      XIST           0.4180479               0.5156832 4.615471e-01  3.006955e-01
+      NEFL          -3.1316926              -3.0430710 3.078567e-14  1.552029e-13

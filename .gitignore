@@ -1,0 +1,27 @@
+# Large data, not tracked (download from SRA / rebuild locally)
+fastq/
+aligned/
+reference/
+star_index*/
+kallisto/reference/
+kallisto/quant*/
+sra/
+_STARtmp/
+*.bam
+*.bai
+*.fastq.gz
+*.idx
+*.rds
+*.RData
+
+# Personal notes
+*walkthrough*
+*recap*
+docs/archive/
+
+# R / OS
+.Rhistory
+.Rproj.user/
+.DS_Store
+Thumbs.db
+desktop.ini
