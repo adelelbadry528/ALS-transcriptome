@@ -60,6 +60,15 @@ Loss of nuclear TDP-43 lets cryptic exons into some neuronal transcripts; the be
 
 Bulk RNA-seq at this depth is a weak tool for cryptic splicing; the results are consistent with TDP-43 loss of function in part of the ALS samples but do not demonstrate it.
 
+### Leave-one-out (script 18)
+
+The main STAR + DESeq2 model (5,706 DEGs) was refitted 12 times, each time without one sample.
+
+- All 11 key genes (CHAT, STMN2, NEFL, CCL2, CHI3L2, S100A9, SPP1, RIPK1, RIPK3, HOXC8, HOXC10) stay at padj < 0.05 in every refit.
+- The Wald statistics stay highly correlated with the main model (r 0.969-0.998).
+- Without SRR32032820, the ALS sample closest to the controls in the PCA, the DEG count goes up slightly (5,965; r = 0.988) and the key genes become more significant, so this sample is not driving the result.
+- The largest change comes from leaving out SRR32032824, the only male control: 4,345 DEGs (1,736 lost, r = 0.969). With one male control, part of the DEG list may carry a sex effect; the key genes are not affected.
+
 ## Repository layout
 
 ```
@@ -72,11 +81,12 @@ counts/                      final STAR gene count matrix + provenance
 kallisto/qc/                 kallisto quantification QC
 qc/multiqc_report.html       FastQC / MultiQC of all 24 FASTQ files
 scripts/pipeline/            FASTQ to counts: download, reference, FastQC, STAR, RSeQC, kallisto
-scripts/R/                   numbered analysis scripts 00-17
+scripts/R/                   numbered analysis scripts 00-18
 results/                     kallisto_tximport, 01_exploratory, 02_DESeq2, 02_DESeq2_sensitivity_covariates,
                              03_comparison, 04_enrichment, 05_figures, 06_checks,
                              07_robustness_lfcThreshold_SVA_RUV, 08_celltype_deconvolution,
-                             09_external_validation_GSE153960, 10_reference_deconvolution, 11_cryptic_splicing
+                             09_external_validation_GSE153960, 10_reference_deconvolution, 11_cryptic_splicing,
+                             12_leave_one_out
 reports/                     mapping QC, software versions, conda package list, project_report.md (full report)
 ```
 
@@ -93,7 +103,7 @@ reports/                     mapping QC, software versions, conda package list, 
 2. FASTQ to counts: run `scripts/pipeline/01_*.sh` to `08_*.sh` from the project root (see `scripts/pipeline/README.md`).
 3. Statistics: open `ALS-transcriptome.Rproj` (or set the working directory to the project root) and run `scripts/R/` in numerical order. Paths are relative to the project root (`here` package).
 
-Raw FASTQ files, BAMs, genome indices and R objects (`.rds`) are not in the repository because of their size. Scripts 13 to 16 run directly from the files that are included (script 17 needs the STAR output in `aligned/`); scripts 15 and 16 download the external datasets (GSE153960, GSE190442) into `data/external/`.
+Raw FASTQ files, BAMs, genome indices and R objects (`.rds`) are not in the repository because of their size. Scripts 13 to 16 and 18 run directly from the files that are included (script 17 needs the STAR output in `aligned/`); scripts 15 and 16 download the external datasets (GSE153960, GSE190442) into `data/external/`.
 
 ## Limitations
 

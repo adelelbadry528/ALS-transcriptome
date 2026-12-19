@@ -158,7 +158,7 @@ Scripts (numbered, in scripts/R/): 00 tximport, 01 and 02 exploratory QC, 01b se
 
 - Compare the results with a peer-reviewed version of the source study once available, including any update to its Table S1.
 
-- Additional analyses: leave-one-out without SRR32032820 (the ALS sample closest to controls). STMN2 cryptic exon usage was examined afterwards (script 17): the cryptic junction is seen in 3 of 8 ALS samples and no control, at low read counts.
+- Additional analyses were run after this report (scripts 13-18; details in README.md): a fold-change threshold and hidden-confounder correction (SVA, RUVg), marker-based and reference-based cell-type deconvolution, external validation in GSE153960, TDP-43 cryptic splicing (the STMN2 cryptic junction is seen in 3 of 8 ALS samples and no control, at low read counts) and a leave-one-out analysis (all key genes stay significant in all 12 refits, including without SRR32032820).
 
 ## Appendix A. Data provenance and issues resolved
 
